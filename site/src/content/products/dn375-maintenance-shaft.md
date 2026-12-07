@@ -115,6 +115,9 @@ componentPhotos:
   - image: "../../assets/images/dn375-riser-component.jpg"
     alt: "Plain-ended DN375 PVC riser section"
     caption: "Riser, DN375, DN300 or DN225."
+  - image: "../../assets/images/dn375-drop-tee-component.jpg"
+    alt: "SMS AXEDO drop tee for the DN375 maintenance shaft, a riser section with a branch socket on one side"
+    caption: "Drop tee (DT2 to DT7). Takes a DN150 or DN225 branch."
   - image: "../../assets/images/dn375-seal-component.jpg"
     alt: "Moulded rubber sealing ring for the DN375 riser to Top Hat joint, shown at an angle"
     caption: "DN375 Seal, riser to Top Hat."
@@ -185,8 +188,35 @@ configurations:
     ref: 10
     configuration: "Base, RRJ 180° Straight"
     size: "DN225"
-  - ref: 11
-    configuration: "Drop Tee"
+  - code: "DT6"
+    ref: 11
+    configuration: "Drop tee, DN375 riser"
+    size: "DN225"
+    notes: "Optional"
+  - code: "DT7"
+    ref: 11
+    configuration: "Drop tee, DN375 riser"
+    size: "DN150"
+    notes: "Optional"
+  - code: "DT2"
+    ref: 11
+    configuration: "Drop tee, DN300 riser"
+    size: "DN225"
+    notes: "Optional"
+  - code: "DT3"
+    ref: 11
+    configuration: "Drop tee, DN300 riser"
+    size: "DN150"
+    notes: "Optional"
+  - code: "DT4"
+    ref: 11
+    configuration: "Drop tee, DN225 riser"
+    size: "DN225"
+    notes: "Optional"
+  - code: "DT5"
+    ref: 11
+    configuration: "Drop tee, DN225 riser"
+    size: "DN150"
     notes: "Optional"
 installationSections:
   - heading: "Installation depth"
@@ -200,7 +230,7 @@ installationSections:
       - "Option 1: access cover with concrete surround, 300mm clear opening, distributes traffic load to surrounding bedding rather than the PP structure"
       - "Option 2: access cover with concrete surround, 225mm clear opening"
   - heading: "Lateral drop-in connections"
-    body: "DN100 and DN150 lateral connections can be added on-site using a drop tee."
+    body: "DN150 and DN225 lateral connections can be added on site using a drop tee (DT2 to DT7), which replaces a riser section and carries the branch socket."
   - heading: "Bends & reducers"
     body: "PVC sweep bends (1020mm radius) are available in 5°, 10°, 15°, 30° and 45° increments for angled connections. Reducers (R1: DN375–DN300, R2: DN300–DN225) step the riser diameter down where a smaller connecting pipe or access cap is required, and a Drop-Tee 87° FFF fitting adds a DN225 or DN150 branch connection to a DN375, DN300 or DN225 riser."
 standards:
