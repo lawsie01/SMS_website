@@ -9,7 +9,7 @@ import SearchModal from './SearchModal.astro';
 const utilityLinks = [
   { label: 'Approvals', href: '/approvals/' },
   { label: 'Technical Resources', href: '/technical-resources/' },
-  { label: 'Contact', href: '/contact/' },
+  { label: 'Contact Us', href: '/contact/' },
 ];
 
 // Main nav (bar 2) — every top-level item is a click-triggered dropdown
@@ -241,7 +241,7 @@ const productFamilies = products
               aria-controls="about-nav-panel"
               class="nav-trigger flex items-center gap-1.5 hover:text-white transition-colors"
             >
-              About
+              About Us
               <svg data-nav-chevron="about" class="w-3.5 h-3.5 shrink-0 transition-transform" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
@@ -329,7 +329,7 @@ const productFamilies = products
           {[
             { label: 'Why Plastic vs Concrete', href: '/why-plastic-vs-concrete/' },
             { label: 'Applications', href: '/applications/' },
-            { label: 'About', href: '/about/' },
+            { label: 'About Us', href: '/about/' },
           ].map((item) => (
             <li>
               <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}
