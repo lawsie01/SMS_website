@@ -123,7 +123,8 @@ const facts = [
                   ['Brand', p.data.brand],
                   ['Manufacturer', p.data.manufacturer],
                   ['Made in', p.data.countryOfManufacture],
-                  ['Diameter', p.data.dnSize],
+                  ['Riser diameter', p.data.dnSize],
+                  ['Inlet/outlet', p.data.inletOutletSizes],
                   ['Max depth', p.data.atAGlance.find((r) => r.label === 'Depth')?.value],
                 ].map(([label, value]) => (
                   <div class="flex items-baseline justify-between gap-3 border-t border-sms-charcoal-100 py-1.5">

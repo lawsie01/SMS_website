@@ -2,6 +2,7 @@
 title: "DN375 Maintenance Shaft"
 brand: "AXEDO"
 dnSize: "DN375"
+inletOutletSizes: "DN150 and DN225"
 category: "maintenance-shaft"
 order: 1
 shortDescription: "Modular polypropylene maintenance shaft for gravity sewer reticulation. Class D maximum, to 4m depth."
@@ -75,7 +76,6 @@ assemblyRenders:
       - { n: 2, x: 19.8, y: 17.0 }
       - { n: 6, x: 29.5, y: 22.2 }
       - { n: 7, x: 30.9, y: 34.9 }
-      - { n: 6, x: 30.9, y: 45.5 }
       - { n: 11, x: 30.9, y: 60.0 }
       - { n: 7, x: 30.9, y: 72.1 }
       - { n: 10, x: 24.0, y: 88.0 }

@@ -2,10 +2,11 @@
 title: "DN1000 Maintenance Hole"
 brand: "ROMOLD"
 dnSize: "DN1000"
+inletOutletSizes: "DN150 to DN375"
 category: "maintenance-hole"
 order: 3
 shortDescription: "Person-accessible polypropylene maintenance hole for trunk sewers, with a fixed ladder, 600mm clear opening and Class D maximum access cover options."
-cardUseCase: "Trunk sewer and deeper reticulation access requiring person entry, standard installation up to 6m. Up to 5m in groundwater conditions."
+cardUseCase: "Trunk sewer and deeper reticulation access requiring person entry, standard installation up to 6m."
 overview: >-
   The Romold Maintenance Hole 1000 (MH) is a modular gravity sewer maintenance hole
   system with an inside nominal diameter of 1000mm, suitable for depths up to 6m.
@@ -66,8 +67,6 @@ specSections:
         value: "±3.75° minimum (vertical and horizontal); simultaneous changes reduce the maximum achievable value"
       - label: "Buoyancy (max groundwater height)"
         value: "5m above inflow pipe invert level"
-      - label: "Minimum installation depth"
-        value: "TBC (to be confirmed)"
       - label: "Trench width (standard install)"
         value: "Embedment zone (lc) 400mm min; total trench width 1930mm min"
       - label: "Trench width (groundwater conditions)"
@@ -345,7 +344,7 @@ standards:
     description: "Many water authorities maintain their own accepted-products lists, standard drawings and installation requirements. Confirm with relevant authority prior to use."
 faqs:
   - question: "What is the maximum installation depth of the DN1000 Maintenance Hole?"
-    answer: "Standard installation is rated to a maximum depth of 6m. That drops to 5m in a high water table or groundwater conditions, and the trench must be wider to compensate. Separately, the structure carries its own buoyancy rating for a maximum groundwater height of 5m above the inflow pipe invert level. Depth is built up in 250mm riser increments plus a trimmable cone. Minimum installation depth is still being confirmed."
+    answer: "Standard installation is rated to a maximum depth of 6m. That drops to 5m in a high water table or groundwater conditions, and the trench must be wider to compensate. Separately, the structure carries its own buoyancy rating for a maximum groundwater height of 5m above the inflow pipe invert level. Depth is built up in 250mm riser increments plus a trimmable cone."
   - question: "Can someone physically enter the DN1000 Maintenance Hole?"
     answer: "Yes. It is fitted with a fixed ladder to EN 14396 and a 600mm clear opening, designed for person entry under the operator's confined space procedures. The smaller DN375 Shaft and DN600 Chamber are not person-entry structures."
   - question: "Is the DN1000 Hole rated for Class D traffic loads?"

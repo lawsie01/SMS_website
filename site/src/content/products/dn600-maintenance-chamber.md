@@ -2,10 +2,11 @@
 title: "DN600 Maintenance Chamber"
 brand: "AXEDO"
 dnSize: "DN600"
+inletOutletSizes: "DN150 and DN225"
 category: "maintenance-chamber"
 order: 2
 shortDescription: "Corrugated polyethylene riser maintenance chamber for deeper sewer connections, rated to Class D maximum, to 6m depth."
-cardUseCase: "Deeper reticulation and trunk sewer maintenance access, standard installation up to 6m. Up to 5m in groundwater conditions."
+cardUseCase: "Deeper reticulation and trunk sewer maintenance access, standard installation up to 6m."
 overview: >-
   The Axedo Maintenance Chamber 600 (MC) is a modular gravity sewer maintenance
   chamber system with an inside nominal diameter of 600mm, suitable for depths up to

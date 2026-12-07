@@ -6,6 +6,7 @@ interface Props {
   href: string;
   title: string;
   dnSize?: string;
+  inletOutletSizes?: string;
   brand: string;
   useCase: string;
   image?: ImageMetadata;
@@ -13,7 +14,7 @@ interface Props {
   imageBackground?: 'dark' | 'light' | 'white';
 }
 
-const { href, title, dnSize, brand, useCase, image, imageAlt = '', imageBackground = 'light' } = Astro.props;
+const { href, title, dnSize, inletOutletSizes, brand, useCase, image, imageAlt = '', imageBackground = 'light' } = Astro.props;
 // 'light' matches the exact backdrop baked into the "-clover" 3D renders;
 // 'white' is for real photography shot on true white — using the wrong one
 // leaves a visible seam around the image (see --color-render-bg).
@@ -35,6 +36,12 @@ const bgClass = imageBackground === 'dark' ? 'bg-sms-charcoal-900' : imageBackgr
     <p class="text-xs font-semibold tracking-wide uppercase text-sms-slate-500">{brand}{dnSize ? ` · ${dnSize}` : ''}</p>
     <h3 class="mt-1 text-lg font-bold text-sms-charcoal-900">{title}</h3>
     <p class="mt-2 text-sm text-sms-charcoal-400 grow">{useCase}</p>
+    {inletOutletSizes && (
+      <p class="mt-4 pt-3 border-t border-sms-charcoal-100 text-xs text-sms-slate-500">
+        <span class="font-mono uppercase tracking-wide">Inlet/outlet</span>
+        <span class="ml-2 font-medium text-sms-charcoal-700">{inletOutletSizes}</span>
+      </p>
+    )}
     <span class="mt-5 text-sm font-semibold text-sms-charcoal-900 sms-link self-start">View specs &rarr;</span>
   </div>
 </a>

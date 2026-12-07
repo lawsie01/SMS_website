@@ -108,6 +108,10 @@ const products = defineCollection({
       title: z.string(),
       brand: z.enum(['AXEDO', 'ROMOLD', 'SMS']),
       dnSize: z.string().optional(),
+      // Inlet and outlet pipe sizes the base sockets take, as a reader
+      // would say them. Shown on the product tiles and the About
+      // manufacturing tiles beside the riser diameter, which is dnSize.
+      inletOutletSizes: z.string().optional(),
       category: z.enum([
         'maintenance-shaft',
         'maintenance-chamber',
