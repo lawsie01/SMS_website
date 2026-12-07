@@ -114,10 +114,10 @@ assemblyRenders:
     callouts:
       - { n: 1, x: 32.2, y: 12.9 }
       - { n: 2, x: 35.0, y: 25.1 }
-      - { n: 5, x: 2.9, y: 42.0 }
+      - { n: 5, x: 29.5, y: 43.0 }
       - { n: 3, x: 40.3, y: 52.0 }
       - { n: 2, x: 34.9, y: 73.1 }
-      - { n: 4, x: 24.2, y: 85.4 }
+      - { n: 4, x: 40.0, y: 85.4 }
 assemblyRendersIntro: "The chamber exploded, shown below with an optional lateral connection (DN100 and DN150 available). Lateral connections are drilled in on site with a hole saw, rubber collar and straight connector."
 componentPhotos:
   - image: "../../assets/images/dn600-base-component.jpg"
@@ -154,9 +154,14 @@ configurations:
     ref: 4
     configuration: "Base"
     notes: "Full code list under Base part codes above"
-  - ref: 5
-    configuration: "Lateral connection"
-    notes: "Optional; DN100 or DN150, drilled in on site"
+  - code: "LC4-LAT100"
+    ref: 5
+    configuration: "Lateral connection, DN100"
+    notes: "Optional; drilled in on site with a hole saw and rubber collar"
+  - code: "LC3-LAT150"
+    ref: 5
+    configuration: "Lateral connection, DN150"
+    notes: "Optional; drilled in on site with a hole saw and rubber collar"
   - code: "ACCMHTHCIFD"
     configuration: "Top Hat access cover with concrete infill lid"
     notes: "Class D maximum"
@@ -174,7 +179,7 @@ installationSections:
       - "Standard Top Hat access cover (with optional vegetation ring); distributes traffic load to the surrounding foundation, not the PE riser"
       - "Top Hat access cover with a concrete infill lid (ACCMHTHCIFD)"
   - heading: "Lateral drop-in connections"
-    body: "DN100 and DN150 lateral connections can be added on-site with a hole saw (127mm/5\" for DN100, 178mm/7\" for DN150), rubber collar and straight connector. No need to return the unit to the factory."
+    body: "DN100 and DN150 lateral connections can be added on-site with a hole saw (127mm/5\" for DN100, 178mm/7\" for DN150), rubber collar and straight connector (LC4-LAT100 for DN100, LC3-LAT150 for DN150). No need to return the unit to the factory."
 standards:
   - code: "WSA 137:2019"
     description: "Industry standard for PVC-U, PP and PE maintenance shafts, chambers and holes for sewerage"

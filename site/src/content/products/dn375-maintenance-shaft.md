@@ -76,10 +76,9 @@ assemblyRenders:
       - { n: 6, x: 29.5, y: 22.2 }
       - { n: 7, x: 30.9, y: 34.9 }
       - { n: 6, x: 30.9, y: 45.5 }
-      - { n: 11, x: 6.4, y: 52.5 }
-      - { n: 7, x: 30.9, y: 60.0 }
+      - { n: 11, x: 30.9, y: 60.0 }
       - { n: 7, x: 30.9, y: 72.1 }
-      - { n: 10, x: 8.4, y: 88.0 }
+      - { n: 10, x: 24.0, y: 88.0 }
   - image: "../../assets/images/dn375-assembly-riser-dn300.png"
     alt: "Exploded view of the SMS AXEDO DN375 Maintenance Shaft reduced to a DN300 riser with a PVC screw access cap and an optional lateral connection"
     caption: "DN300 riser with a screw access cap."
@@ -88,11 +87,10 @@ assemblyRenders:
       - { n: 4, x: 42.3, y: 19.7 }
       - { n: 5, x: 45.6, y: 28.6 }
       - { n: 7, x: 46.2, y: 37.9 }
-      - { n: 11, x: 2.6, y: 49.5 }
-      - { n: 7, x: 46.2, y: 55.5 }
+      - { n: 11, x: 46.2, y: 55.5 }
       - { n: 7, x: 46.2, y: 65.3 }
       - { n: 8, x: 40.9, y: 77.0 }
-      - { n: 10, x: 18.2, y: 88.4 }
+      - { n: 10, x: 34.0, y: 88.4 }
   - image: "../../assets/images/dn375-assembly-riser-dn225.png"
     alt: "Exploded view of the SMS AXEDO DN375 Maintenance Shaft reduced to a DN225 riser with a PVC screw access cap and an optional lateral connection"
     caption: "DN225 riser with a screw access cap."
@@ -101,12 +99,11 @@ assemblyRenders:
       - { n: 4, x: 40.0, y: 19.8 }
       - { n: 5, x: 45.9, y: 28.4 }
       - { n: 7, x: 46.6, y: 35.6 }
-      - { n: 11, x: 8.2, y: 46.0 }
-      - { n: 7, x: 46.6, y: 51.5 }
+      - { n: 11, x: 46.6, y: 51.5 }
       - { n: 7, x: 46.6, y: 59.3 }
       - { n: 9, x: 46.6, y: 72.2 }
       - { n: 8, x: 43.4, y: 81.9 }
-      - { n: 10, x: 10.6, y: 89.0 }
+      - { n: 10, x: 28.0, y: 89.0 }
 assemblyRendersIntro: "Three riser options are shown below. Reducers step the DN375 riser down to DN300 (R1) or DN225 (R2) where a smaller access cap suits the job. The DN375 riser utilises the Top Hat access cover, with an optional concrete vegetation ring. Both reduced risers take the access cover with its concrete surround."
 componentPhotos:
   - image: "../../assets/images/dn375-base-component.jpg"
@@ -138,7 +135,8 @@ componentPhotos:
     caption: "Reducers R1 and R2."
 configurationsIntro: "See below for component part codes."
 configurations:
-  - ref: 1
+  - code: "MSCVR375"
+    ref: 1
     configuration: "Concrete vegetation ring"
     notes: "Optional accessory for the Top Hat access cover"
   - code: "ACCMHTHCSDMS"
@@ -163,7 +161,8 @@ configurations:
   - code: "LC2-225"
     ref: 5
     configuration: "DN225 PVC screw access cap"
-  - ref: 6
+  - code: "ARTHS0375"
+    ref: 6
     configuration: "Seal"
   - ref: 7
     configuration: "Riser, DN375, DN300 or DN225"

@@ -139,7 +139,7 @@ configGroups:
         configuration: "RRJ 270° (90° deflection)"
   - heading: "DN225 inlet/outlet"
     rows:
-      - code: "MHB1000225180"
+      - code: "MHB1000225180S"
         configuration: "RRJ 180° Straight"
       - code: "MHB10002254WC"
         configuration: "RRJ Cross (4-Way)"
@@ -201,7 +201,7 @@ assemblyRenders:
       - { n: 3, x: 38.1, y: 18.4 }
       - { n: 4, x: 36.6, y: 29.2 }
       - { n: 5, x: 34.2, y: 40.7 }
-      - { n: 8, x: 3.0, y: 45.5 }
+      - { n: 8, x: 23.0, y: 46.0 }
       - { n: 6, x: 30.8, y: 53.0 }
       - { n: 5, x: 33.4, y: 59.8 }
       - { n: 6, x: 30.8, y: 67.7 }
@@ -216,7 +216,7 @@ assemblyRenders:
       - { n: 3, x: 37.9, y: 18.4 }
       - { n: 4, x: 36.0, y: 29.2 }
       - { n: 5, x: 33.6, y: 40.7 }
-      - { n: 8, x: 3.0, y: 45.5 }
+      - { n: 8, x: 23.0, y: 46.0 }
       - { n: 6, x: 30.4, y: 53.0 }
       - { n: 5, x: 32.8, y: 59.8 }
       - { n: 9, x: 54.1, y: 65.4 }
@@ -286,9 +286,14 @@ configurations:
     ref: 7
     configuration: "Base"
     notes: "Full code list under Base part codes above"
-  - ref: 8
-    configuration: "Lateral connection"
-    notes: "Optional; DN100 or DN150, drilled in on site"
+  - code: "LC5-LAT100MH"
+    ref: 8
+    configuration: "Lateral connection, DN100"
+    notes: "Optional; drilled in on site with the LCS100MH hole saw"
+  - code: "LC6-LAT150MH"
+    ref: 8
+    configuration: "Lateral connection, DN150"
+    notes: "Optional; drilled in on site with the LCS150MH hole saw"
   - ref: 9
     configuration: "Internal drop"
     notes: "Optional; carries the lateral down to invert level"
@@ -307,7 +312,7 @@ installationSections:
       - "Option 1: concrete cover plate incorporating the access cover"
       - "Option 2: concrete load distribution ring with access cover"
   - heading: "Lateral drop-in connections"
-    body: "DN100 and DN150 lateral connections can be added on-site with a matched hole saw and rubber collar kit (LC5/LC6-LAT100/150MH with LCS100/150MH hole saws)."
+    body: "DN100 and DN150 lateral connections can be added on-site with a matched hole saw and rubber collar kit: LC5-LAT100MH with the LCS100MH hole saw for DN100, LC6-LAT150MH with LCS150MH for DN150."
   - heading: "Person entry"
     body: "DN1000 Hole is fitted with a fixed ladder to EN 14396 for safe person entry, subject to the operator's confined space entry procedures."
     images:
