@@ -1,0 +1,14 @@
+{
+  "name": "sms-astryx-theme",
+  "private": true,
+  "type": "module",
+  "description": "Generates site/src/styles/astryx-tokens.css from the SMS brand colours using the Astryx theme engine.",
+  "scripts": {
+    "generate": "node generate.mjs"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.19",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

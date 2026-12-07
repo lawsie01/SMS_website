@@ -47,22 +47,22 @@ function mapsUrl(loc: { addressLine1?: string; addressLine2?: string }): string 
         <div class="grid sm:grid-cols-2 gap-5">
           <div>
             <label for="name" class="block text-sm font-medium text-sms-charcoal-700 mb-1">Name *</label>
-            <input type="text" id="name" name="name" required autocomplete="name" class="w-full rounded-md border border-sms-charcoal-200 px-3 py-2.5 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none" />
+            <input type="text" id="name" name="name" required autocomplete="name" class="w-full rounded-md border px-3 py-2.5" />
           </div>
           <div>
             <label for="company" class="block text-sm font-medium text-sms-charcoal-700 mb-1">Company</label>
-            <input type="text" id="company" name="company" autocomplete="organization" class="w-full rounded-md border border-sms-charcoal-200 px-3 py-2.5 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none" />
+            <input type="text" id="company" name="company" autocomplete="organization" class="w-full rounded-md border px-3 py-2.5" />
           </div>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-5">
           <div>
             <label for="email" class="block text-sm font-medium text-sms-charcoal-700 mb-1">Email *</label>
-            <input type="email" id="email" name="email" required autocomplete="email" class="w-full rounded-md border border-sms-charcoal-200 px-3 py-2.5 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none" />
+            <input type="email" id="email" name="email" required autocomplete="email" class="w-full rounded-md border px-3 py-2.5" />
           </div>
           <div>
             <label for="phone" class="block text-sm font-medium text-sms-charcoal-700 mb-1">Phone</label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" class="w-full rounded-md border border-sms-charcoal-200 px-3 py-2.5 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none" />
+            <input type="tel" id="phone" name="phone" autocomplete="tel" class="w-full rounded-md border px-3 py-2.5" />
           </div>
         </div>
 
@@ -75,7 +75,7 @@ function mapsUrl(loc: { addressLine1?: string; addressLine2?: string }): string 
             aria-expanded="false"
             aria-controls="product-panel"
             aria-labelledby="product-label product-summary"
-            class="sms-press w-full flex items-center justify-between gap-2 rounded-md border border-sms-charcoal-200 px-3 py-2 text-sm text-left text-sms-charcoal-700 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none"
+            class="sms-press w-full flex items-center justify-between gap-2 rounded-md border border-control px-3 py-2 text-sm text-left text-sms-charcoal-700"
           >
             <span id="product-summary">Select product(s) (optional)</span>
             <svg id="product-chevron" class="w-4 h-4 shrink-0 text-sms-charcoal-400 transition-transform" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -100,7 +100,7 @@ function mapsUrl(loc: { addressLine1?: string; addressLine2?: string }): string 
 
         <div>
           <label for="message" class="block text-sm font-medium text-sms-charcoal-700 mb-1">Project details *</label>
-          <textarea id="message" name="message" required rows="5" class="w-full rounded-md border border-sms-charcoal-200 px-3 py-2.5 focus:border-sms-green-600 focus:ring-1 focus:ring-sms-green-600 outline-none" placeholder="Install depth, inlet sizes, load rating, timeframe, location..."></textarea>
+          <textarea id="message" name="message" required rows="5" class="w-full rounded-md border px-3 py-2.5" placeholder="Install depth, inlet sizes, load rating, timeframe, location..."></textarea>
         </div>
 
         <button type="submit" class="sms-press inline-flex items-center rounded-md bg-sms-charcoal-900 px-6 py-3 text-base font-semibold text-white hover:bg-sms-charcoal-700 transition-colors">
