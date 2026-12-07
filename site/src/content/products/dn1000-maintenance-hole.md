@@ -304,6 +304,8 @@ installationSections:
     body: "Standard installation is rated to a maximum depth of 6m, reducing to a maximum of 5m in high water table or groundwater conditions. The surrounding trench must also be wider (see Bedding & backfill below). Separately, the structure carries a buoyancy rating for a maximum groundwater height of 5m above the inflow pipe invert level. Depth is built up from base + riser(s) + cone in 250mm increments; the cone neck can additionally be trimmed up to 250mm, cut between ribs (10mm spacing) for fine height adjustment."
   - heading: "Bedding & backfill"
     body: "Minimum 100mm of non-cohesive granular bedding is required below the base (rounded material ≤32mm or broken gravel ≤16mm), compacted to a minimum degree of compaction of DPr ≥ 97%. Trench width around the chamber must be at least 400mm (standard) or 500mm (groundwater conditions) at every point, compacted in 200–400mm layers to a minimum degree of compaction of DPr ≥ 97%. Approved bedding and backfill material must be used, refer to SMS and local authority requirements. Contact SMS for detailed installation instructions."
+  - heading: "Base installation"
+    body: "Position and level the base on the prepared support area so that it lines up with the connecting pipes. Check the alignment and flow direction of the base before you make the connections. The base has a 0.5° fall from inlet to outlet."
   - heading: "Access cover options"
     body: "Three access cover arrangements are available, all rated to Class D maximum:"
     bullets:
