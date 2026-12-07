@@ -41,9 +41,10 @@ const hasNotes = rows.some((r) => r.notes);
                 )}
               </td>
             )}
-            <td class="px-3 py-2 font-mono text-xs text-sms-charcoal-900">
-              {row.code ?? <span class="font-sans text-sms-charcoal-400">No code</span>}
-            </td>
+            {/* A part with no code of its own, such as the riser, leaves the
+                cell empty. The label that used to sit here read as a status
+                on a product rather than as an absent field. */}
+            <td class="px-3 py-2 font-mono text-xs text-sms-charcoal-900">{row.code}</td>
             <td class="px-3 py-2 text-sms-charcoal-900">{row.configuration}</td>
             {hasSize && <td class="px-3 py-2 text-sms-charcoal-900">{row.size ?? 'N/A'}</td>}
             {hasNotes && <td class="px-3 py-2 text-sms-charcoal-500">{row.notes ?? 'N/A'}</td>}
