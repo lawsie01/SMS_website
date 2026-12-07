@@ -93,25 +93,6 @@ const applications = [
     </div>
   </section>
 
-  <style>
-    .range-tile {
-      opacity: 0;
-      transform: translateY(2.5rem);
-      transition: opacity var(--sms-motion-slow) var(--sms-ease-out),
-                  transform var(--sms-motion-slow) var(--sms-ease-out);
-    }
-    .range-tile.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .range-tile {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-    }
-  </style>
 
   <script>
     const tiles = document.querySelectorAll<HTMLElement>('#range-grid .range-tile');

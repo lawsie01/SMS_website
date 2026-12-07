@@ -64,6 +64,11 @@ const organizationSchema = {
     <meta name="twitter:card" content="summary_large_image" />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify(organizationSchema)} />
+    {/* Anything whose resting state is hidden until a script shows it hangs
+        its CSS off this class, so the content is visible when scripting is
+        off or a script fails. Inline and in the head, so it lands before the
+        body paints and nothing flashes. */}
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <slot name="head" />
   </head>
   <body>

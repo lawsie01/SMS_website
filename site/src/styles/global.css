@@ -124,6 +124,27 @@ html {
 }
 
 @layer components {
+  /* The homepage range tiles rise in as they enter the viewport. The hidden
+     start state only applies when scripting is on: without it the grid was
+     three invisible tiles, because nothing ever added .is-visible. */
+  .js .range-tile {
+    opacity: 0;
+    transform: translateY(2.5rem);
+    transition: opacity var(--sms-motion-slow) var(--sms-ease-out),
+                transform var(--sms-motion-slow) var(--sms-ease-out);
+  }
+  .js .range-tile.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .js .range-tile {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
   /* Nothing on the site responded to a press. Hover told you a thing was
      live, then the click had no physical answer until the next page painted.
      One pixel down on :active gives the button a travel, which on a touch
