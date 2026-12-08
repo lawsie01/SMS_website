@@ -290,11 +290,11 @@ configurations:
   - code: "LC5-LAT100MH"
     ref: 8
     configuration: "Lateral connection, DN100"
-    notes: "Optional"
+    notes: "Optional; drilled in on site with the LCS100MH hole saw"
   - code: "LC6-LAT150MH"
     ref: 8
     configuration: "Lateral connection, DN150"
-    notes: "Optional"
+    notes: "Optional; drilled in on site with the LCS150MH hole saw"
   - ref: 9
     configuration: "Internal drop"
     notes: "Optional"
