@@ -6,7 +6,7 @@ inletOutletSizes: "DN150 and DN225"
 category: "maintenance-shaft"
 order: 1
 shortDescription: "Modular polypropylene maintenance shaft for gravity sewer reticulation. Class D maximum, to 4m depth."
-cardUseCase: "Reticulation mains, property connections and infill maintenance access up to 4m deep."
+cardUseCase: "Reticulation mains, property connections and sewer infill access up to 4m deep."
 overview: >-
   The Axedo Maintenance Shaft 375 (MS) is a modular gravity sewer maintenance shaft
   system with an inside nominal diameter of 375mm, suitable for depths up to 4m. It's

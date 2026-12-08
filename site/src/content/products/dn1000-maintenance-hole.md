@@ -224,14 +224,14 @@ assemblyRenders:
       - { n: 6, x: 30.4, y: 71.4 }
       - { n: 5, x: 33.9, y: 76.6 }
       - { n: 7, x: 36.2, y: 87.2 }
-assemblyRendersIntro: "Two ways to bring an optional high-level lateral connection in. The external connection passes straight through the riser wall. The internal drop turns the lateral down inside the structure and carries it to invert level on a bracketed pipe."
+assemblyRendersIntro: "Two methods to install an optional high-level lateral connection. The external connection passes through the riser wall. The internal drop turns the lateral down inside the structure and carries it to invert level."
 componentPhotos:
   - image: "../../assets/images/dn1000-tophat-component.jpg"
     alt: "SMS Top Hat access cover for the DN1000 hole, with its ribbed load-spreading base"
-    caption: "Top Hat access cover (ACCMHTHCSDMH)."
+    caption: "Top Hat access cover."
   - image: "../../assets/images/dn1000-vegetation-ring-component.jpg"
     alt: "Concrete vegetation ring, the annular collar that drops over the Top Hat access cover"
-    caption: "Optional concrete vegetation ring (MCCVR)."
+    caption: "Optional concrete vegetation ring."
   - image: "../../assets/images/dn1000-internal-drop-component.jpg"
     alt: "Internal drop assembly: the lateral turns down inside the structure and discharges at invert level"
     caption: "Internal drop assembly."
@@ -243,24 +243,24 @@ componentPhotos:
     caption: "MH Base, showing the moulded anti-slip floor."
   - image: "../../assets/images/dn1000-cone-component.jpg"
     alt: "SMS ROMOLD DN1000 cone, reducing from the 1000mm base to the 600mm access cover"
-    caption: "MH Cone (MHRC600)."
+    caption: "MH Cone."
   - image: "../../assets/images/dn1000-riser-component.jpg"
     alt: "SMS ROMOLD DN1000 riser section with a fixed ladder section mounted inside it"
     caption: "MH Riser, with a fixed ladder section installed."
   - image: "../../assets/images/dn1000-seal-1000-component.jpg"
     alt: "DN1000 element seal, the moulded rubber ring used at the base, riser and cone joints"
-    caption: "Element seal, base, riser and cone joints (MHG1000)."
+    caption: "Element seal, base, riser and cone joints."
   - image: "../../assets/images/dn1000-seal-0625-component.jpg"
     alt: "DN625 element seal, the smaller moulded rubber ring between the cone and the access cover"
-    caption: "Element seal, cone to access cover (MHG0625)."
+    caption: "Element seal, cone to access cover."
 configurations:
   - code: "MCCVR"
     ref: 1
     configuration: "Concrete vegetation ring"
-    notes: "Optional; sits around the cover at surface level"
+    notes: "Optional"
   - code: "ACCMHTHCSDMH"
     ref: 2
-    configuration: "Standard Top Hat access cover"
+    configuration: "Top Hat access cover - solid top"
     notes: "Class D maximum, 600mm clear opening"
   - code: "MHG0625"
     ref: 3
@@ -286,21 +286,21 @@ configurations:
   - code: "MHB1000<size><angle>"
     ref: 7
     configuration: "Base"
-    notes: "Full code list under Base part codes above"
+    notes: "Refer to the base part codes above"
   - code: "LC5-LAT100MH"
     ref: 8
     configuration: "Lateral connection, DN100"
-    notes: "Optional; drilled in on site with the LCS100MH hole saw"
+    notes: "Optional"
   - code: "LC6-LAT150MH"
     ref: 8
     configuration: "Lateral connection, DN150"
-    notes: "Optional; drilled in on site with the LCS150MH hole saw"
+    notes: "Optional"
   - ref: 9
     configuration: "Internal drop"
-    notes: "Optional; carries the lateral down to invert level"
+    notes: "Optional"
   - code: "ACCMHTHCIFDMH"
-    configuration: "Top Hat access cover with concrete infill lid"
-    notes: "Class D maximum"
+    configuration: "Top Hat access cover - concrete infill"
+    notes: "Class D maximum, 600mm clear opening"
 installationSections:
   - heading: "Installation depth"
     body: "Standard installation is rated to a maximum depth of 6m, reducing to a maximum of 5m in high water table or groundwater conditions. The surrounding trench must also be wider (see Bedding & backfill below). Separately, the structure carries a buoyancy rating for a maximum groundwater height of 5m above the inflow pipe invert level. Depth is built up from base + riser(s) + cone in 250mm increments; the cone neck can additionally be trimmed up to 250mm, cut between ribs (10mm spacing) for fine height adjustment."
