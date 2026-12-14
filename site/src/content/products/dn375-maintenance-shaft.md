@@ -221,6 +221,8 @@ configurations:
 installationSections:
   - heading: "Installation depth"
     body: "Maximum standard installation depth is 4m. Riser height is trimmed on-site to suit the exact cover-to-invert depth required."
+  - heading: "Bedding & backfill"
+    body: "Minimum 100mm granular bedding is required below the base. Bedding and embedment material is sand to WSA-PS-360 or 5mm minus crushed rock to WSA-PS-361, compacted to a minimum degree of compaction of DPr ≥ 97%. The embedment zone (lc) is 400mm minimum for a standard installation, for a total trench width of 800mm minimum, or 500mm in groundwater conditions for a total of 1400mm. Contact SMS for detailed installation instructions."
   - heading: "Handling & weight"
     body: "DN375 Shaft components are supplied as separate base, riser and cap/access-cover elements, each light enough for one or two people to place by hand."
   - heading: "Jointing"

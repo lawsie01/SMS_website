@@ -173,7 +173,7 @@ installationSections:
   - heading: "Installation depth"
     body: "Standard installation is rated to a maximum depth of 6m, reducing to a maximum of 5m in high water table/groundwater conditions. The corrugated riser is field-cut to the required length, with the cut made on a corrugation valley and deburred."
   - heading: "Bedding & backfill"
-    body: "Minimum 100mm granular bedding below the base is required. Trench width around the chamber must be at least 400mm (standard) or 500mm (groundwater conditions) at every point, compacted in 200–400mm layers to a minimum degree of compaction of DPr ≥ 97%. Approved bedding and backfill material must be used, refer to SMS and local authority requirements. Contact SMS for detailed installation instructions."
+    body: "Minimum 100mm granular bedding below the base is required. The embedment zone (lc) around the chamber must be at least 400mm (standard) or 500mm (groundwater conditions) at every point, for a total trench width of 1482mm or 1682mm minimum, compacted in 200–400mm layers to a minimum degree of compaction of DPr ≥ 97%. Approved bedding and backfill material must be used, refer to SMS and local authority requirements. Contact SMS for detailed installation instructions."
   - heading: "Jointing"
     body: "All seals must be adequately lubricated with an approved jointing lubricant before assembly."
   - heading: "Access cover options"
