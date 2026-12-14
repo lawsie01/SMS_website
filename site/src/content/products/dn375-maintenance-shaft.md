@@ -223,6 +223,8 @@ installationSections:
     body: "Maximum standard installation depth is 4m. Riser height is trimmed on-site to suit the exact cover-to-invert depth required."
   - heading: "Handling & weight"
     body: "DN375 Shaft components are supplied as separate base, riser and cap/access-cover elements, each light enough for one or two people to place by hand."
+  - heading: "Jointing"
+    body: "All seals must be adequately lubricated with an approved jointing lubricant before assembly."
   - heading: "Access cover options"
     body: "Two access cover arrangements are available:"
     bullets:
