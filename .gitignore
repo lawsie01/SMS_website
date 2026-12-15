@@ -6,7 +6,9 @@
 .claude/skills/
 skills-lock.json
 
-# preview bundles built by tools/preview/make_preview.sh — 13MB of inlined
-# assets, regenerated from dist on demand and published as an artifact
+# single-file bundles built by tools/preview/make_preview.sh — 14MB of inlined
+# assets, regenerated from dist on demand, published as an artifact or sent to
+# someone outside the organisation. Build output, not source.
 sms-site-preview.html
+sms-site-standalone.html
 *-preview.html
